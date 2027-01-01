@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sigil: free logo marks for small businesses</title>
+<meta name="description" content="Type your business name, pick your trade, and get a clean logo mark. Free SVG, PNG and favicon. No signup.">
+<meta name="theme-color" content="#F2ECDF">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#generator">Skip to the generator</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="Sigil home"><span class="brand-mark" aria-hidden="true"></span>Sigil</a>
+    <nav aria-label="Main">
+      <a href="#generator">Make a mark</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#website">Website</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <p class="eyebrow">Free logo marks. No signup.</p>
+    <h1>A clean logo mark <em>for your business.</em></h1>
+    <p class="lede">Type your business name. Pick your trade. Get a mark built from your initials and a simple symbol for your work. Download the SVG, a 1024px PNG and a favicon. It is free.</p>
+    <a class="btn btn-ink hero-cta" href="#generator">Make your mark</a>
+  </section>
+
+  <section id="generator" class="wrap gen" aria-labelledby="gen-title">
+    <div class="gen-head">
+      <h2 id="gen-title">Make your mark</h2>
+      <p>Your last choices stay in this browser. Press New variation for a fresh mark.</p>
+    </div>
+    <div class="gen-grid">
+      <form class="panel controls" id="controls" autocomplete="off" novalidate>
+        <div class="field">
+          <label for="name">Business name</label>
+          <input id="name" name="name" type="text" maxlength="40" placeholder="e.g. Harbor Plumbing" value="Harbor Plumbing" spellcheck="false" autocapitalize="words" required>
+        </div>
+        <div class="field">
+          <label for="trade">Trade</label>
+          <div class="select-wrap"><select id="trade" name="trade"></select></div>
+        </div>
+        <fieldset class="field">
+          <legend>Style</legend>
+          <div class="styles" id="styles" role="radiogroup" aria-label="Style"></div>
+        </fieldset>
+        <fieldset class="field">
+          <legend>Palette</legend>
+          <div class="palettes" id="palettes" aria-label="Palette"></div>
+        </fieldset>
+      </form>
+
+      <div class="panel preview">
+        <div class="tabs" role="tablist" aria-label="Preview the mark on">
+          <button type="button" class="tab" role="tab" id="tab-light" aria-selected="true" aria-controls="stage" data-view="light">Light</button>
+          <button type="button" class="tab" role="tab" id="tab-dark" aria-selected="false" aria-controls="stage" data-view="dark">Dark</button>
+          <button type="button" class="tab" role="tab" id="tab-shop" aria-selected="false" aria-controls="stage" data-view="shop">Shopfront</button>
+        </div>
+
+        <div class="stage" id="stage" role="tabpanel" aria-live="polite" aria-labelledby="tab-light" data-view="light">
+          <div class="stage-pane stage-light" id="pane-light">
+            <div class="mark-slot" id="mark-light"></div>
+          </div>
+          <div class="stage-pane stage-dark" id="pane-dark" hidden>
+            <div class="mark-slot" id="mark-dark"></div>
+          </div>
+          <div class="stage-pane stage-shop" id="pane-shop" hidden>
+            <div class="shop">
+              <div class="shop-sign">
+                <div class="mark-slot shop-mark" id="mark-shop"></div>
+                <div class="shop-name" id="shop-name">Harbor Plumbing</div>
+              </div>
+              <div class="shop-awning" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <div class="shop-front" aria-hidden="true">
+                <div class="shop-window"><span></span><span></span></div>
+                <div class="shop-door"><b></b></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="button" class="btn btn-accent btn-big" id="variation">New variation</button>
+          <div class="meta" id="meta">
+            <span id="meta-var">Variation 1</span>
+            <span class="pill" id="meta-reg" data-reg="pending">Saving...</span>
+          </div>
+        </div>
+
+        <div class="downloads" role="group" aria-label="Download the mark">
+          <button type="button" class="btn btn-ink" id="dl-svg">SVG</button>
+          <button type="button" class="btn btn-ink" id="dl-png">PNG 1024</button>
+          <button type="button" class="btn btn-ink" id="dl-fav">Favicon 64</button>
+        </div>
+
+        <div class="share">
+          <button type="button" class="btn btn-line" id="share">Share link</button>
+          <output class="share-url" id="share-url" for="share"></output>
+        </div>
+
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+  <section class="wrap how" aria-labelledby="how-title">
+    <div class="sec-head">
+      <h2 id="how-title">How it works</h2>
+      <p>No account. No install. No design skills.</p>
+    </div>
+    <ol class="steps">
+      <li class="step">
+        <span class="step-num" aria-hidden="true">1</span>
+        <h3>Type your business name</h3>
+        <p>Your initials go into the mark. Short names work best.</p>
+      </li>
+      <li class="step">
+        <span class="step-num" aria-hidden="true">2</span>
+        <h3>Pick your trade</h3>
+        <p>Each trade has a simple symbol. A drop for plumbing, a cup for a cafe, a roof for roofing.</p>
+      </li>
+      <li class="step">
+        <span class="step-num" aria-hidden="true">3</span>
+        <h3>Choose a style and a palette</h3>
+        <p>Six styles, 13 color sets. Press New variation until one feels right, then download.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section class="wrap files" aria-labelledby="files-title">
+    <div class="sec-head">
+      <h2 id="files-title">Three files, ready to use</h2>
+      <p>Every download is made in your browser from the mark on screen.</p>
+    </div>
+    <div class="file-grid">
+      <article class="file-card">
+        <h3>SVG</h3>
+        <p>A vector file. Scale it from a business card to a van wrap and it stays sharp.</p>
+      </article>
+      <article class="file-card">
+        <h3>PNG 1024</h3>
+        <p>A 1024 x 1024 pixel file with a clear background. The mark keeps its own solid shapes, so it sits well on light and dark pages.</p>
+      </article>
+      <article class="file-card">
+        <h3>Favicon 64</h3>
+        <p>A 64 x 64 pixel file for your browser tab and bookmarks.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="gallery" class="wrap gallery" aria-labelledby="gallery-title">
+    <div class="sec-head gallery-head">
+      <div>
+        <h2 id="gallery-title">Recent marks</h2>
+        <p>Marks saved in the public registry. Each one has a share link.</p>
+      </div>
+      <button type="button" class="btn btn-line" id="gal-refresh">Refresh</button>
+    </div>
+    <div class="gal-grid" id="gal-grid"></div>
+    <p class="gal-empty" id="gal-empty">Loading recent marks...</p>
+    <p class="stats" id="stats"></p>
+  </section>
+
+  <section id="website" class="website" aria-labelledby="website-title">
+    <div class="wrap website-in">
+      <h2 id="website-title">Need a real website too?</h2>
+      <p class="website-copy">A logo mark is a start. A one-page site puts your name, your work and your phone number on the web, with your new mark at the top.</p>
+      <p class="offer">$199 one-page site. $99.50 to start, $99.50 before go-live.</p>
+      <a class="btn btn-ink" href="https://smokemixlab.org" rel="noopener">Go to smokemixlab.org</a>
+    </div>
+  </section>
+
+  <section class="wrap faq" aria-labelledby="faq-title">
+    <div class="sec-head">
+      <h2 id="faq-title">Questions</h2>
+    </div>
+    <details>
+      <summary>Is Sigil free?</summary>
+      <p>Yes. Make as many marks as you like. There is no signup, no email and no payment.</p>
+    </details>
+    <details>
+      <summary>Do I need an account?</summary>
+      <p>No. Your last choices stay in your own browser.</p>
+    </details>
+    <details>
+      <summary>Does it work offline?</summary>
+      <p>Yes for making marks. The generator runs in your browser after the page loads, so you can pick styles, press New variation and download files with no connection. Share links, the gallery and the registry need a connection.</p>
+    </details>
+    <details>
+      <summary>How does the registry work?</summary>
+      <p>Each mark gets a short seed: a code made from your name, your trade, your style, your palette and the variation number. When you are online, Sigil saves that seed in a public registry and gives it a share link. New variation asks the registry for the next free seed, so two people who use the same setup do not get the same mark.</p>
+    </details>
+    <details>
+      <summary>Can I use the mark for my business?</summary>
+      <p>Yes. Put it on signs, cards, vans and your website. You own what you make.</p>
+    </details>
+    <details>
+      <summary>Why does the PNG have a clear background?</summary>
+      <p>The PNG is 1024 x 1024 pixels with a clear background, so you can place it on any color. The mark itself has its own solid shapes, so the letters and symbol stay readable.</p>
+    </details>
+  </section>
+
+</main>
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p>Sigil. Free logo marks for small businesses.</p>
+    <p class="foot-links"><a href="https://github.com/smxkeplugg-oss/sigil" rel="noopener">Source on GitHub</a><a href="https://smokemixlab.org" rel="noopener">smokemixlab.org</a></p>
+  </div>
+</footer>
+<script src="/generator.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
