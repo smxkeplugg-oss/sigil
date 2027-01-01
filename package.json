@@ -1,0 +1,13 @@
+{
+  "name": "sigil",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free geometric logo marks for small businesses. Cloudflare Worker, static assets and a D1 registry.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "python3 -m http.server 3000 --directory dist/site"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
